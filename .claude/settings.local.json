@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod 600 *)",
+      "Bash(ssh-add *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
