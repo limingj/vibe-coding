@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp/
+
+# Build output
+dist/
+build/
+unpackage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+*.env
+.env.local
+.env.*.local
+
+# Java
+server/target/
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+logs/
+
+# Claude
+.claude/

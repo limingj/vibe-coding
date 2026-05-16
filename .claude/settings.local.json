@@ -4,7 +4,14 @@
       "Bash(chmod 600 *)",
       "Bash(ssh-add *)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "WebSearch",
+      "Read(//c/Program Files \\(x86\\)/Tencent/**)",
+      "Read(//c/Program Files/Tencent/**)",
+      "Bash(npx husky *)",
+      "Bash(chmod +x .husky/commit-msg .husky/pre-commit)"
     ]
   }
 }
